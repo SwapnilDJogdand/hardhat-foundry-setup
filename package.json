@@ -1,0 +1,27 @@
+{
+  "name": "hardhat-foundry-mix",
+  "version": "1.0.0",
+  "description": "Hardhat (deploy) + Foundry (test) mixed setup",
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run script/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run script/deploy.js --network sepolia",
+    "test:hardhat": "hardhat test",
+    "test:foundry": "forge test -vv",
+    "test:all": "npm run test:hardhat && forge test -vv",
+    "coverage:hardhat": "hardhat coverage",
+    "coverage:foundry": "forge coverage --report lcov",
+    "gas:hardhat": "hardhat test",
+    "gas:foundry": "forge test --gas-report > foundry-gas-report.txt",
+    "clean": "hardhat clean && forge clean"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "dotenv": "^16.4.0",
+    "hardhat": "^2.22.0",
+    "hardhat-gas-reporter": "^1.0.10",
+    "solidity-coverage": "^0.8.12"
+  }
+}

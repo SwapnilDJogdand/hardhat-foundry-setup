@@ -1,0 +1,24 @@
+# Env — never commit real keys
+.env
+
+# Hardhat
+node_modules/
+artifacts/
+cache/
+typechain-types/
+
+# Foundry
+out/
+forge-cache/
+broadcast/
+
+# Coverage & gas reports
+coverage/
+lcov.info
+coverage.json
+hardhat-gas-report.txt
+foundry-gas-report.txt
+
+# OS
+.DS_Store
+Thumbs.db
